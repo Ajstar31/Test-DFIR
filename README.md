@@ -5,7 +5,7 @@ Cybersecurity Projects
 
 
 
-I’m a cybersecurity learner with a strong interest in Digital Forensics and Incident Response (DFIR). I’m currently building hands-on skills through DFIR projects, labs, and continuous learning in cybersecurity. This GitHub documents my progress, practical work, and growth in defensive security.
+I’m a cybersecurity learner with a strong interest in SOC Analyst and  Digital Forensics and Incident Response (DFIR). I’m currently building hands-on skills through SOC and DFIR projects, labs, and continuous learning in cybersecurity. This GitHub documents my progress, practical work, and growth in defensive security.
 
 ## Objective
 
